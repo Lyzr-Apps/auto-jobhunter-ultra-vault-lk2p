@@ -1,0 +1,23 @@
+{
+  "agent_name": "Job Discovery Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "jobs_found": [
+      {
+        "company": "string",
+        "title": "string",
+        "location": "string",
+        "job_type": "string",
+        "posted_date": "string",
+        "job_url": "string",
+        "description": "string",
+        "status": "string"
+      }
+    ],
+    "total_found": "number",
+    "summary": "string",
+    "email_sent": "boolean"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "agent_name": "Status Monitor Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "status_updates": [
+      {
+        "company": "string",
+        "title": "string",
+        "previous_status": "string",
+        "new_status": "string",
+        "details": "string",
+        "detected_at": "string"
+      }
+    ],
+    "total_updates": "number",
+    "summary": "string",
+    "email_sent": "boolean"
+  }
+}

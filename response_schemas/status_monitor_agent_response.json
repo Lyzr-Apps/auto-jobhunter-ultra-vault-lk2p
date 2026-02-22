@@ -1,0 +1,38 @@
+{
+  "agent_name": "Status Monitor Agent",
+  "agent_id": "699a9ed4c668848b72d5fe04",
+  "description": "Scans Gmail inbox for application-related emails (confirmations, interview invites, rejections, offers), matches them to tracked jobs, determines status changes, and sends notification emails when changes are detected.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status_updates": [
+      {
+        "company": "string",
+        "title": "string",
+        "previous_status": "string",
+        "new_status": "string",
+        "details": "string",
+        "detected_at": "string"
+      }
+    ],
+    "total_updates": "number",
+    "summary": "string",
+    "email_sent": "boolean"
+  },
+  "example_response": {
+    "status_updates": [
+      {
+        "company": "sample string",
+        "title": "sample string",
+        "previous_status": "sample string",
+        "new_status": "sample string",
+        "details": "sample string",
+        "detected_at": "sample string"
+      }
+    ],
+    "total_updates": 0,
+    "summary": "sample string",
+    "email_sent": false
+  }
+}

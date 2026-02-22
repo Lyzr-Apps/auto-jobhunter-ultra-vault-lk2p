@@ -1,0 +1,36 @@
+{
+  "agent_name": "Application Prep Agent",
+  "agent_id": "699a9ed367b05aafe1284857",
+  "description": "Reads jobs marked 'Not Applied' from user input, generates AI-customized cover letters for each job based on its description and user's resume/profile, and sends a summary email with prepared applications.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "prepared_applications": [
+      {
+        "company": "string",
+        "title": "string",
+        "cover_letter": "string",
+        "status": "string",
+        "job_url": "string"
+      }
+    ],
+    "total_prepared": "number",
+    "summary": "string",
+    "email_sent": "boolean"
+  },
+  "example_response": {
+    "prepared_applications": [
+      {
+        "company": "sample string",
+        "title": "sample string",
+        "cover_letter": "sample string",
+        "status": "sample string",
+        "job_url": "sample string"
+      }
+    ],
+    "total_prepared": 0,
+    "summary": "sample string",
+    "email_sent": false
+  }
+}

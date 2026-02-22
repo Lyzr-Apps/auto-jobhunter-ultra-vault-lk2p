@@ -1,0 +1,20 @@
+{
+  "agent_name": "Application Prep Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "prepared_applications": [
+      {
+        "company": "string",
+        "title": "string",
+        "cover_letter": "string",
+        "status": "string",
+        "job_url": "string"
+      }
+    ],
+    "total_prepared": "number",
+    "summary": "string",
+    "email_sent": "boolean"
+  }
+}

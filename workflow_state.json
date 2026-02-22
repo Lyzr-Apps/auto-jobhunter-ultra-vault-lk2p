@@ -1,0 +1,31 @@
+{
+  "agents": [
+    {
+      "name": "Job Discovery Agent",
+      "agent_id": "699a9ed2c668848b72d5fe02",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "has_schedule": true,
+      "schedule_id": "699a9edb399dfadeac38221f",
+      "schedule_cron": "0 8 * * *",
+      "schedule_timezone": "UTC"
+    },
+    {
+      "name": "Application Prep Agent",
+      "agent_id": "699a9ed367b05aafe1284857",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_schedule": false
+    },
+    {
+      "name": "Status Monitor Agent",
+      "agent_id": "699a9ed4c668848b72d5fe04",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_schedule": true,
+      "schedule_id": "699a9edb399dfadeac382220",
+      "schedule_cron": "0 */12 * * *",
+      "schedule_timezone": "UTC"
+    }
+  ]
+}

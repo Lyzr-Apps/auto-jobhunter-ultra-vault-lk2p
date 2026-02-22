@@ -1,0 +1,42 @@
+{
+  "agent_name": "Job Discovery Agent",
+  "agent_id": "699a9ed2c668848b72d5fe02",
+  "description": "Searches LinkedIn for new job postings matching user-defined criteria (title, location, job type, keywords). Formats results into structured rows. Performs duplicate detection against existing entries. Sends a discovery summary email.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "jobs_found": [
+      {
+        "company": "string",
+        "title": "string",
+        "location": "string",
+        "job_type": "string",
+        "posted_date": "string",
+        "job_url": "string",
+        "description": "string",
+        "status": "string"
+      }
+    ],
+    "total_found": "number",
+    "summary": "string",
+    "email_sent": "boolean"
+  },
+  "example_response": {
+    "jobs_found": [
+      {
+        "company": "sample string",
+        "title": "sample string",
+        "location": "sample string",
+        "job_type": "sample string",
+        "posted_date": "sample string",
+        "job_url": "sample string",
+        "description": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "total_found": 0,
+    "summary": "sample string",
+    "email_sent": false
+  }
+}
